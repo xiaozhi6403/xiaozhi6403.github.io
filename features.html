@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Features - EtaTick</title>
+    <link rel="icon" type="image/png" href="../web/favicon.png">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.8;
+            color: #1e293b;
+            background-color: #f8fafc;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem 20px;
+        }
+
+        header {
+            background: white;
+            border-bottom: 1px solid #e2e8f0;
+            padding: 1rem 0;
+            margin-bottom: 2rem;
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #2563eb;
+            text-decoration: none;
+        }
+
+        .back-link {
+            color: #64748b;
+            text-decoration: none;
+        }
+
+        .back-link:hover {
+            color: #2563eb;
+        }
+
+        .content {
+            background: white;
+            padding: 3rem;
+            border-radius: 0.5rem;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: #1e293b;
+        }
+
+        .last-updated {
+            color: #64748b;
+            margin-bottom: 2rem;
+            font-size: 0.9rem;
+        }
+
+        h2 {
+            font-size: 1.75rem;
+            margin-top: 2.5rem;
+            margin-bottom: 1rem;
+            color: #1e293b;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 0.5rem;
+        }
+
+        h3 {
+            font-size: 1.25rem;
+            margin-top: 1.5rem;
+            margin-bottom: 0.75rem;
+            color: #334155;
+        }
+
+        p {
+            margin-bottom: 1rem;
+            color: #475569;
+        }
+
+        ul {
+            margin-left: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+            color: #475569;
+        }
+
+        strong {
+            color: #1e293b;
+        }
+
+        .feature-section {
+            margin-bottom: 2rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem 0;
+            color: #64748b;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            .content {
+                padding: 2rem 1.5rem;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">EtaTick</a>
+            <a href="index.html" class="back-link">← Back to Home</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <div class="content">
+            <h1>EtaTick Feature Overview</h1>
+            <p class="last-updated">Last updated: December 18, 2025</p>
+
+            <p>EtaTick is a lightweight <strong>time management app</strong> focused on three things:<br>
+            <strong>todos (tasks)</strong>, a <strong>calendar view</strong>, and a <strong>Pomodoro-style focus timer</strong>.<br>
+            All data is stored <strong>locally on your device</strong> in the current version.</p>
+
+            <h2>1. Design Philosophy</h2>
+            <div class="feature-section">
+                <ul>
+                    <li><strong>Local-first</strong>: All todos and related data are stored in a local database so the app works even when offline.</li>
+                    <li><strong>Anonymous use</strong>: You can use the core features without creating an account or logging in.</li>
+                    <li><strong>Clear structure</strong>: The app helps you manage work from three angles – <strong>Todo list, Calendar, Focus timer</strong>.</li>
+                    <li><strong>Paper-like UI</strong>: Colors and typography aim for a calm, "e‑ink" reading experience with reduced visual fatigue.</li>
+                </ul>
+            </div>
+
+            <h2>2. Core Features</h2>
+
+            <div class="feature-section">
+                <h3>2.1 Home – Todo List</h3>
+                <ul>
+                    <li>Shows all todos sorted by target time:
+                        <ul>
+                            <li>Top section: <strong>Incomplete todos</strong>;</li>
+                            <li>Bottom section: <strong>Completed todos</strong>.</li>
+                        </ul>
+                    </li>
+                    <li>Each todo displays its target date/time and a short content preview.</li>
+                    <li>Completed todos are visually dimmed and their text is shown with a strike-through.</li>
+                    <li>A floating <strong>"+" button</strong> at the bottom-right:
+                        <ul>
+                            <li>Opens a bottom sheet to add a new todo;</li>
+                            <li>Lets you enter content and choose a target date/time;</li>
+                            <li>Saves the todo into the local, anonymous database.</li>
+                        </ul>
+                    </li>
+                    <li>Todo item interactions:
+                        <ul>
+                            <li>Tap the checkbox on the right to toggle between incomplete/complete;</li>
+                            <li>Long-press to confirm deletion, which moves the todo into the local trash.</li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="feature-section">
+                <h3>2.2 Calendar View</h3>
+                <ul>
+                    <li>Uses a calendar component in <strong>month + agenda</strong> mode:
+                        <ul>
+                            <li>Todo text appears directly inside the calendar cells, truncated if too long;</li>
+                            <li>The agenda view below the calendar lists all todos for the selected day.</li>
+                        </ul>
+                    </li>
+                    <li>Each calendar entry corresponds to one todo, using its target time as the event time:
+                        <ul>
+                            <li>Incomplete todos are shown with a highlighted accent color;</li>
+                            <li>Completed todos use a softer gray tone.</li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="feature-section">
+                <h3>2.3 Focus Timer (Pomodoro)</h3>
+                <ul>
+                    <li>A dedicated "Timer" tab in the bottom TabBar:
+                        <ul>
+                            <li>Shows a large circular countdown (mm:ss);</li>
+                            <li>Default Pomodoro duration is 25 minutes, adjustable between <strong>5–60 minutes</strong>;</li>
+                            <li>Supports <strong>Start / Pause / Reset / Duration setting</strong>.</li>
+                        </ul>
+                    </li>
+                    <li>Ideal for:
+                        <ul>
+                            <li>Focusing on one small task;</li>
+                            <li>Finishing a todo within a fixed time window;</li>
+                            <li>Practicing Pomodoro-style time blocks.</li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="feature-section">
+                <h3>2.4 Todo Trash (Recycle Bin)</h3>
+                <ul>
+                    <li>Provides a <strong>local trash</strong> for deleted todos:
+                        <ul>
+                            <li>Long-press a todo on the home page → Confirm delete → The todo moves into the trash;</li>
+                            <li>The trash lists each item's content, target time and deletion time;</li>
+                            <li>You can restore a todo from the trash back to the main todo list.</li>
+                        </ul>
+                    </li>
+                    <li>The trash entry is accessible from the drawer page in the top-right of the home screen.</li>
+                </ul>
+            </div>
+
+            <div class="feature-section">
+                <h3>2.5 Drawer Page (More)</h3>
+                <p>A menu icon in the top-right of the home screen opens the drawer page, which includes:</p>
+                <ul>
+                    <li><strong>User Agreement</strong>: Opens user agreement document;</li>
+                    <li><strong>Privacy Policy</strong>: Opens privacy policy document;</li>
+                    <li><strong>Feature Overview</strong>: Opens this document;</li>
+                    <li><strong>Trash</strong>: View and restore deleted todos;</li>
+                    <li><strong>App Version</strong>: Shows the current app version and build number;</li>
+                    <li><strong>Language Switcher</strong>: Quickly switch between English, Chinese (Simplified/Traditional), French, German and Japanese.</li>
+                </ul>
+            </div>
+
+            <h2>3. Permissions and Safety</h2>
+            <p>The current mobile project configuration does <strong>not</strong> request sensitive permissions such as location, camera, photo library or microphone.<br>
+            Core functionality is centered around <strong>local text data and time management</strong>, without relying on hardware that could impact your privacy.</p>
+
+            <h2>4. Usage Tips</h2>
+            <ul>
+                <li>Use <strong>todos</strong> for tasks with clear deadlines (meetings, deadlines, reminders) and review them in the calendar to see the big picture.</li>
+                <li>Use the <strong>focus timer</strong> to stay concentrated – ideally, work on one task per Pomodoro.</li>
+                <li>Keep your list clean and manageable using the <strong>Incomplete / Completed</strong> sections and the trash.</li>
+            </ul>
+
+            <p style="margin-top: 2rem; padding-top: 2rem; border-top: 1px solid #e2e8f0;">If you have suggestions or feature requests, feel free to contact us through the <strong>User Feedback</strong> entry in the app.<br>
+            We'll keep iterating on EtaTick to make every session of planning and focusing a bit smoother.</p>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 EtaTick. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
